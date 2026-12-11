@@ -1,0 +1,10 @@
+[package]
+name = "pivon-extra"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Opt-in modules for the Pivon local AI assistant"
+repository = "https://github.com/Shadrous/pivon-extra"
+
+[dependencies]
+serde_json = "1.0"
