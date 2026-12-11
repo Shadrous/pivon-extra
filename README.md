@@ -1,18 +1,18 @@
 # Pivon Extras
 
-Optional in-process Rust modules for [Pivon](https://github.com/Shadrous/pivon). Activate individual modules in **Settings → Extensions → Pivon Extras**. A new profile starts with all extras off. Activating a module requires no network request or process launch.
+Optional rule packs for [Pivon](https://github.com/Shadrous/pivon). Open **Settings → Extensions → Pivon Extras** and select **Install**. Pivon verifies the download and activates the pack for the current profile. Installed packs work offline and can be switched off from the same screen.
 
-| Module | Behavior |
+| Pack | Behavior |
 |---|---|
-| English and Turkish tool routing | Selects native tool groups using historical English and Turkish cues. Core tools, compute, gated result lookup and external tools stay available when offered by the host. Requests without matching cues get the full structural tool set. |
-| English and Turkish action notes | Flags recognized completion claims when the current turn has no matching verified result. Treat the note as a heuristic and inspect the tool trace. |
-| English and Turkish citation cues | Excludes common words from the citation addendum’s lexical matching and localizes the source label when the historical Turkish character cue matches. |
-| Turkish weekdays | Accepts Turkish names and abbreviations in `compute` date operations and adds an optional `weekday_tr` to calendar results. ISO weekday numbering and calendar rules stay the same. |
+| English and Turkish tool routing | Focuses the offered native tool schemas using English and Turkish cues. Unmatched prompts use the default structural list. |
+| English and Turkish action notes | Flags recognized completion claims without a matching verified tool outcome. |
+| English and Turkish citations | Filters common words during source matching and can localize the appended source label. |
+| Turkish weekdays | Accepts Turkish weekday aliases in Compute and adds a localized weekday field. |
 
-The modules recover language-specific logic from Pivon commit [`5b56cac`](https://github.com/Shadrous/pivon/commit/5b56cac). The host still owns permission checks, the storage boundary, model requests and tool execution. Historical keyword-based approval shortcuts are outside this extension API. No measured improvement is claimed for the adapted modules.
+Pivon interprets the JSON files through fixed runtime hooks and owns tool execution, approvals, network policy and storage. The packs recover language-specific rules retired in [the multilingual cleanup](https://github.com/Shadrous/pivon/commit/5b56cac). Improvements in model performance require separate measurement.
 
-## Add a module
+## Contributing
 
-Keep the implementation in its own `src/` module, add a stable `Module` ID and UI metadata, and test it independently with `cargo test --locked`. Pivon pins this repository to a reviewed revision and maps modules to explicit runtime hooks. Profile configuration uses stable string IDs so unknown IDs can survive round trips. A new module needs a host integration and an updated Pivon build.
+The `v1/` directory contains the installable rule packs. Changes to a pack need a Pivon catalog update with the new immutable Git revision and SHA-256. A new kind of behavior requires a corresponding host hook. The original Rust implementation remains available in `src/` for reference.
 
 [Apache 2.0](LICENSE-APACHE)

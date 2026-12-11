@@ -1,0 +1,194 @@
+[
+  {
+    "tools": [
+      "read_file",
+      "write_file",
+      "list_dir",
+      "ripgrep_search",
+      "file_batch"
+    ],
+    "cues": [
+      "file",
+      "folder",
+      "directory",
+      "document",
+      "readme",
+      "log",
+      "grep",
+      "code",
+      "repo",
+      "project",
+      "source",
+      "save as",
+      "write to",
+      "open ",
+      "read ",
+      "copy ",
+      "move ",
+      "rename ",
+      "organize",
+      "archive",
+      "contents",
+      "dosya",
+      "klasör",
+      "belge",
+      "dizin",
+      "kod"
+    ]
+  },
+  {
+    "tools": [
+      "shell_exec"
+    ],
+    "cues": [
+      "shell",
+      "terminal",
+      "command",
+      "run ",
+      "execute",
+      "script",
+      "install",
+      "process",
+      "kill ",
+      "git ",
+      "brew",
+      "npm",
+      "pip ",
+      "cargo",
+      "disk space",
+      "uptime",
+      "ping ",
+      "çalıştır",
+      "komut",
+      "kur ",
+      "yükle"
+    ]
+  },
+  {
+    "tools": [
+      "schedule_task",
+      "list_scheduled_tasks",
+      "cancel_scheduled_task"
+    ],
+    "cues": [
+      "remind",
+      "schedule",
+      "every ",
+      "daily",
+      "weekly",
+      "monthly",
+      "tomorrow",
+      "tonight",
+      "o'clock",
+      "task",
+      "cancel",
+      "alarm",
+      "timer",
+      "later",
+      "appointment",
+      "at noon",
+      "in the morning",
+      "in the evening",
+      "hatırlat",
+      "planla",
+      "görev",
+      "iptal",
+      "her gün",
+      "yarın",
+      "saat ",
+      "randevu"
+    ]
+  },
+  {
+    "tools": [
+      "hardware_diagnostics"
+    ],
+    "cues": [
+      "gpu",
+      "vram",
+      "cpu",
+      "ram",
+      "hardware",
+      "temperature",
+      "fan",
+      "battery",
+      "disk",
+      "performance",
+      "slow",
+      "system",
+      "computer",
+      "laptop",
+      "memory usage",
+      "utiliz",
+      "donanım",
+      "ekran kartı",
+      "işlemci",
+      "bellek",
+      "sıcaklık",
+      "bilgisayar"
+    ]
+  },
+  {
+    "tools": [
+      "read_skills",
+      "find_skills",
+      "install_skill"
+    ],
+    "cues": [
+      "skill",
+      "plugin",
+      "extension",
+      "install",
+      "yetenek",
+      "eklenti"
+    ]
+  },
+  {
+    "tools": [
+      "compute"
+    ],
+    "cues": [
+      "calculate",
+      "compute",
+      "sum",
+      "total",
+      "average",
+      "percent",
+      "%",
+      "tax",
+      "vat",
+      "kdv",
+      "tco",
+      "csv",
+      "table",
+      "invoice",
+      "fatura",
+      "hesapla",
+      "toplam",
+      "ortalama",
+      "yüzde",
+      "weekday",
+      "business day",
+      "timezone",
+      "next monday",
+      "next tuesday",
+      "next wednesday",
+      "next thursday",
+      "next friday",
+      "next saturday",
+      "next sunday",
+      "coming friday",
+      "iş günü",
+      "hangi gün",
+      "saat dilimi",
+      "pazartesi",
+      "salı",
+      "çarşamba",
+      "perşembe",
+      "cuma",
+      "cumartesi",
+      "pazar",
+      "tarih"
+    ]
+  }
+]

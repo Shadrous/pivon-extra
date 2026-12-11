@@ -1,0 +1,271 @@
+{
+  "rules": [
+    {
+      "tools": [
+        "memory"
+      ],
+      "actions": [
+        "remember",
+        "update"
+      ],
+      "phrases": [
+        [
+          "i've saved",
+          "i have saved",
+          "has been saved",
+          "have been saved",
+          "saved to your memory",
+          "saved in your memory",
+          "saved it to memory",
+          "i've remembered",
+          "i have remembered",
+          "i'll remember",
+          "i will remember",
+          "i've noted",
+          "i have noted",
+          "has been noted",
+          "i've stored",
+          "i have stored",
+          "has been stored",
+          "added to your memory",
+          "added to memory",
+          "i've updated your memory",
+          "memory has been updated"
+        ],
+        [
+          "kaydettim",
+          "hatırlayacağım",
+          "not aldım",
+          "hafızama ekledim"
+        ]
+      ],
+      "corrections": [
+        "could not verify a memory save",
+        "hafıza kaydı doğrulanamadı"
+      ],
+      "specific_phrases": [
+        [
+          "saved to your memory",
+          "saved in your memory",
+          "saved it to memory",
+          "i've remembered",
+          "i have remembered",
+          "i'll remember",
+          "i will remember",
+          "added to your memory",
+          "added to memory",
+          "i've updated your memory",
+          "memory has been updated"
+        ],
+        [
+          "hatırlayacağım",
+          "hafızama ekledim"
+        ]
+      ],
+      "specific_after": [
+        "write_file",
+        "file_batch"
+      ]
+    },
+    {
+      "tools": [
+        "memory"
+      ],
+      "actions": [
+        "forget"
+      ],
+      "phrases": [
+        [
+          "i've forgotten",
+          "i have forgotten",
+          "has been forgotten",
+          "i've deleted",
+          "has been deleted",
+          "removed from your memory",
+          "removed from memory"
+        ],
+        [
+          "unuttum",
+          "sildim"
+        ]
+      ],
+      "corrections": [
+        "could not verify memory deletion",
+        "anı silme işlemi doğrulanamadı"
+      ]
+    },
+    {
+      "tools": [
+        "schedule_task"
+      ],
+      "actions": [],
+      "phrases": [
+        [
+          "i've scheduled",
+          "i have scheduled",
+          "has been scheduled",
+          "reminder is scheduled",
+          "task is scheduled",
+          "is now scheduled",
+          "i've set a reminder",
+          "i have set a reminder",
+          "i've set up a reminder",
+          "reminder has been set",
+          "reminder is set",
+          "reminder is now set",
+          "i'll remind you",
+          "i will remind you"
+        ],
+        [
+          "hatırlatıcı kurdum",
+          "planladım",
+          "hatırlatacağım"
+        ]
+      ],
+      "corrections": [
+        "could not verify task creation",
+        "görev oluşturma işlemi doğrulanamadı"
+      ]
+    },
+    {
+      "tools": [
+        "cancel_scheduled_task"
+      ],
+      "actions": [],
+      "phrases": [
+        [
+          "i've cancelled",
+          "i've canceled",
+          "i have cancelled",
+          "i have canceled",
+          "has been cancelled",
+          "has been canceled",
+          "is now cancelled",
+          "is now canceled"
+        ],
+        [
+          "iptal ettim",
+          "iptal edildi"
+        ]
+      ],
+      "corrections": [
+        "could not verify cancellation",
+        "iptal işlemi doğrulanamadı"
+      ]
+    },
+    {
+      "tools": [
+        "write_file",
+        "file_batch"
+      ],
+      "actions": [],
+      "phrases": [
+        [
+          "wrote to the file",
+          "written to the file",
+          "i've written the file",
+          "i have written the file",
+          "updated the file",
+          "saved the file",
+          "created the file",
+          "modified the file",
+          "moved the files",
+          "renamed the file",
+          "copied the file",
+          "batch completed",
+          "files have been updated",
+          "files have been moved"
+        ],
+        [
+          "dosyayı kaydettim",
+          "dosyayı güncelledim",
+          "dosyayı oluşturdum",
+          "dosyaya yazdım",
+          "dosyaları taşıdım",
+          "dosyayı yeniden adlandırdım"
+        ]
+      ],
+      "corrections": [
+        "could not verify a file change",
+        "dosya değişikliği doğrulanamadı"
+      ]
+    },
+    {
+      "tools": [
+        "shell_exec"
+      ],
+      "actions": [],
+      "phrases": [
+        [
+          "ran the command",
+          "i've run the command",
+          "i have run the command",
+          "executed the command",
+          "i've executed",
+          "command succeeded",
+          "command completed",
+          "script has been run"
+        ],
+        [
+          "komutu çalıştırdım",
+          "komut çalıştırıldı",
+          "betiği çalıştırdım"
+        ]
+      ],
+      "corrections": [
+        "could not verify command completion",
+        "komutun tamamlandığı doğrulanamadı"
+      ]
+    }
+  ],
+  "skip_phrases": [
+    "not ",
+    "n't",
+    "unable",
+    "failed",
+    "fail ",
+    "error",
+    "if ",
+    "would you",
+    "do you want",
+    "should i",
+    "shall i",
+    "değil",
+    "olmadı",
+    "başarısız",
+    "ister misin",
+    "istersen"
+  ],
+  "labels": [
+    "Verification note",
+    "Doğrulama notu"
+  ],
+  "failure_suffix": [
+    "the tool did not report verified success",
+    "araç doğrulanmış başarı bildirmedi"
+  ],
+  "missing_suffix": [
+    "no tool was called for it",
+    "bunun için hiçbir araç çağrılmadı"
+  ],
+  "external_phrases": [
+    [
+      "i've completed",
+      "i have completed",
+      "has been updated",
+      "has been created",
+      "has been sent",
+      "done!"
+    ],
+    [
+      "tamamladım",
+      "güncelledim",
+      "oluşturdum",
+      "gönderdim"
+    ]
+  ],
+  "external_corrections": [
+    "could not verify the external action",
+    "harici işlem doğrulanamadı"
+  ]
+}
